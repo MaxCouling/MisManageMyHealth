@@ -1,8 +1,8 @@
 {
-  "name": "juice-shop",
+  "name": "mismanage-my-health",
   "version": "19.1.1",
   "private": true,
-  "description": "Probably the most modern and sophisticated insecure web application",
+  "description": "A simulation of a broken health document management system",
   "keywords": [
     "web security",
     "web application security",
